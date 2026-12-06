@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0724-find-pivot-index](https://github.com/NanditaMori/Leetcode_Solutions/tree/master/0724-find-pivot-index) |
 | [1202-smallest-string-with-swaps](https://github.com/NanditaMori/Leetcode_Solutions/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/NanditaMori/Leetcode_Solutions/tree/master/1357-apply-discount-every-n-orders) |
+| [1470-shuffle-the-array](https://github.com/NanditaMori/Leetcode_Solutions/tree/master/1470-shuffle-the-array) |
 | [1480-running-sum-of-1d-array](https://github.com/NanditaMori/Leetcode_Solutions/tree/master/1480-running-sum-of-1d-array) |
 | [1929-concatenation-of-array](https://github.com/NanditaMori/Leetcode_Solutions/tree/master/1929-concatenation-of-array) |
 | [2540-minimum-common-value](https://github.com/NanditaMori/Leetcode_Solutions/tree/master/2540-minimum-common-value) |
