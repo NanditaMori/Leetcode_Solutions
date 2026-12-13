@@ -83,6 +83,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0836-rectangle-overlap](https://github.com/NanditaMori/Leetcode_Solutions/tree/master/0836-rectangle-overlap) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/NanditaMori/Leetcode_Solutions/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1201-ugly-number-iii](https://github.com/NanditaMori/Leetcode_Solutions/tree/master/1201-ugly-number-iii) |
+| [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/NanditaMori/Leetcode_Solutions/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [2396-strictly-palindromic-number](https://github.com/NanditaMori/Leetcode_Solutions/tree/master/2396-strictly-palindromic-number) |
 | [3099-harshad-number](https://github.com/NanditaMori/Leetcode_Solutions/tree/master/3099-harshad-number) |
 | [3360-stone-removal-game](https://github.com/NanditaMori/Leetcode_Solutions/tree/master/3360-stone-removal-game) |
@@ -219,6 +220,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0067-add-binary](https://github.com/NanditaMori/Leetcode_Solutions/tree/master/0067-add-binary) |
 | [0268-missing-number](https://github.com/NanditaMori/Leetcode_Solutions/tree/master/0268-missing-number) |
 | [0389-find-the-difference](https://github.com/NanditaMori/Leetcode_Solutions/tree/master/0389-find-the-difference) |
+| [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/NanditaMori/Leetcode_Solutions/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 ## String Matching
 |  |
 | ------- |
