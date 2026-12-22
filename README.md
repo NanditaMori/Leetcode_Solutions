@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0704-binary-search](https://github.com/NanditaMori/Leetcode_Solutions/tree/master/0704-binary-search) |
 | [0724-find-pivot-index](https://github.com/NanditaMori/Leetcode_Solutions/tree/master/0724-find-pivot-index) |
 | [0739-daily-temperatures](https://github.com/NanditaMori/Leetcode_Solutions/tree/master/0739-daily-temperatures) |
+| [0896-monotonic-array](https://github.com/NanditaMori/Leetcode_Solutions/tree/master/0896-monotonic-array) |
 | [1202-smallest-string-with-swaps](https://github.com/NanditaMori/Leetcode_Solutions/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/NanditaMori/Leetcode_Solutions/tree/master/1357-apply-discount-every-n-orders) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/NanditaMori/Leetcode_Solutions/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
