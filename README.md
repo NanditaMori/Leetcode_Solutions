@@ -91,6 +91,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0168-excel-sheet-column-title](https://github.com/NanditaMori/Leetcode_Solutions/tree/master/0168-excel-sheet-column-title) |
 | [0189-rotate-array](https://github.com/NanditaMori/Leetcode_Solutions/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/NanditaMori/Leetcode_Solutions/tree/master/0268-missing-number) |
+| [0319-bulb-switcher](https://github.com/NanditaMori/Leetcode_Solutions/tree/master/0319-bulb-switcher) |
 | [0412-fizz-buzz](https://github.com/NanditaMori/Leetcode_Solutions/tree/master/0412-fizz-buzz) |
 | [0836-rectangle-overlap](https://github.com/NanditaMori/Leetcode_Solutions/tree/master/0836-rectangle-overlap) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/NanditaMori/Leetcode_Solutions/tree/master/1071-greatest-common-divisor-of-strings) |
@@ -280,6 +281,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Brainteaser
 |  |
 | ------- |
+| [0319-bulb-switcher](https://github.com/NanditaMori/Leetcode_Solutions/tree/master/0319-bulb-switcher) |
 | [2396-strictly-palindromic-number](https://github.com/NanditaMori/Leetcode_Solutions/tree/master/2396-strictly-palindromic-number) |
 ## Greedy
 |  |
